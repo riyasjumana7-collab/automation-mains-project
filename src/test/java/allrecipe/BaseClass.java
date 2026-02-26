@@ -37,22 +37,37 @@ public class BaseClass {
         }
 
         // ===== Setup =====
-        @BeforeMethod(alwaysRun = true)
-        public void setUp() {
+        @Parameters("browser")
+    @BeforeMethod(alwaysRun = true)
+    public void setUp(@Optional("chrome") String browser) {
 
-            System.out.println("🚀 Launching browser | Thread: " + Thread.currentThread().getId());
+        System.out.println("🚀 Launching " + browser + " | Thread: " + Thread.currentThread().getId());
 
-            WebDriverManager.chromedriver().setup();
-            driver.set(new ChromeDriver());
+        switch (browser.toLowerCase()) {
 
-            getDriver().manage().window().maximize();
-            getDriver().manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+            case "edge":
+                WebDriverManager.edgedriver().setup();
+                driver.set(new EdgeDriver());
+                break;
 
-            wait.set(new WebDriverWait(getDriver(), Duration.ofSeconds(15)));
-            actions.set(new Actions(getDriver()));
+            case "firefox":
+                WebDriverManager.firefoxdriver().setup();
+                driver.set(new FirefoxDriver());
+                break;
 
-            getDriver().get(BASE_URL);
+            default:
+                WebDriverManager.chromedriver().setup();
+                driver.set(new ChromeDriver());
         }
+
+        getDriver().manage().window().maximize();
+        getDriver().manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+
+        wait.set(new WebDriverWait(getDriver(), Duration.ofSeconds(15)));
+        actions.set(new Actions(getDriver()));
+
+        getDriver().get(BASE_URL);
+    }
 
         // ===== Teardown =====
         @AfterMethod(alwaysRun = true)
