@@ -1,0 +1,594 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="68" total="106" passed="38" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-25T15:24:51 IST" name="AllRecipes Automation Suite" finished-at="2026-02-25T15:28:29 IST" duration-ms="217801">
+    <groups>
+      <group name="core">
+        <method signature="EndToEndTest.homepageTest()[pri:1, instance:allrecipe.EndToEndTest@74fe5c40]" name="homepageTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.searchTest()[pri:2, instance:allrecipe.EndToEndTest@74fe5c40]" name="searchTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.recipesPageTest()[pri:3, instance:allrecipe.EndToEndTest@74fe5c40]" name="recipesPageTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.categoriesTest()[pri:4, instance:allrecipe.EndToEndTest@74fe5c40]" name="categoriesTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.navigationTest()[pri:5, instance:allrecipe.EndToEndTest@74fe5c40]" name="navigationTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.footerTest()[pri:6, instance:allrecipe.EndToEndTest@74fe5c40]" name="footerTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.browserNavTest()[pri:7, instance:allrecipe.EndToEndTest@74fe5c40]" name="browserNavTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.pageLoadTest()[pri:8, instance:allrecipe.EndToEndTest@74fe5c40]" name="pageLoadTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.sitemapTest()[pri:9, instance:allrecipe.EndToEndTest@74fe5c40]" name="sitemapTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.accessibilityTest()[pri:10, instance:allrecipe.EndToEndTest@74fe5c40]" name="accessibilityTest" class="allrecipe.EndToEndTest"/>
+      </group> <!-- core -->
+      <group name="technical">
+        <method signature="ResponsiveUITest.verifyResponsiveLayouts(int,int,java.lang.String)[pri:0, instance:allrecipe.ResponsiveUITest@6743e411]" name="verifyResponsiveLayouts" class="allrecipe.ResponsiveUITest"/>
+        <method signature="EndToEndTest.responsiveTest()[pri:28, instance:allrecipe.EndToEndTest@31190526]" name="responsiveTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.performanceTest()[pri:29, instance:allrecipe.EndToEndTest@31190526]" name="performanceTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.errorPageTest()[pri:30, instance:allrecipe.EndToEndTest@31190526]" name="errorPageTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.socialMediaTest()[pri:31, instance:allrecipe.EndToEndTest@31190526]" name="socialMediaTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.externalLinksTest()[pri:32, instance:allrecipe.EndToEndTest@31190526]" name="externalLinksTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.securityTest()[pri:33, instance:allrecipe.EndToEndTest@31190526]" name="securityTest" class="allrecipe.EndToEndTest"/>
+        <method signature="BrokenLinkDetection.verifyBrokenLinks()[pri:34, instance:allrecipe.BrokenLinkDetection@662ac478]" name="verifyBrokenLinks" class="allrecipe.BrokenLinkDetection"/>
+      </group> <!-- technical -->
+      <group name="recipe">
+        <method signature="EndToEndTest.recipeDetailsTest()[pri:17, instance:allrecipe.EndToEndTest@38425407]" name="recipeDetailsTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.recipeFilterTest()[pri:18, instance:allrecipe.EndToEndTest@38425407]" name="recipeFilterTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.recipeSortingTest()[pri:19, instance:allrecipe.EndToEndTest@38425407]" name="recipeSortingTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.recipeReviewTest()[pri:20, instance:allrecipe.EndToEndTest@38425407]" name="recipeReviewTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.recipeSharingTest()[pri:21, instance:allrecipe.EndToEndTest@38425407]" name="recipeSharingTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.recipePrintTest()[pri:22, instance:allrecipe.EndToEndTest@38425407]" name="recipePrintTest" class="allrecipe.EndToEndTest"/>
+      </group> <!-- recipe -->
+      <group name="user">
+        <method signature="EndToEndTest.loginTest()[pri:11, instance:allrecipe.EndToEndTest@74fe5c40]" name="loginTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.registerTest()[pri:12, instance:allrecipe.EndToEndTest@74fe5c40]" name="registerTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.accountTest()[pri:13, instance:allrecipe.EndToEndTest@74fe5c40]" name="accountTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.savedRecipeTest()[pri:14, instance:allrecipe.EndToEndTest@74fe5c40]" name="savedRecipeTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.profileTest()[pri:15, instance:allrecipe.EndToEndTest@74fe5c40]" name="profileTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.authenticationPresenceTest()[pri:16, instance:allrecipe.EndToEndTest@74fe5c40]" name="authenticationPresenceTest" class="allrecipe.EndToEndTest"/>
+      </group> <!-- user -->
+      <group name="content">
+        <method signature="EndToEndTest.videosTest()[pri:23, instance:allrecipe.EndToEndTest@31190526]" name="videosTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.articlesTest()[pri:24, instance:allrecipe.EndToEndTest@31190526]" name="articlesTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.seasonalTest()[pri:25, instance:allrecipe.EndToEndTest@31190526]" name="seasonalTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.trendingTest()[pri:26, instance:allrecipe.EndToEndTest@31190526]" name="trendingTest" class="allrecipe.EndToEndTest"/>
+        <method signature="EndToEndTest.collectionsTest()[pri:27, instance:allrecipe.EndToEndTest@31190526]" name="collectionsTest" class="allrecipe.EndToEndTest"/>
+      </group> <!-- content -->
+    </groups>
+    <test started-at="2026-02-25T15:24:51 IST" name="Core and User Tests" finished-at="2026-02-25T15:25:41 IST" duration-ms="50261">
+      <class name="allrecipe.EndToEndTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:24:51 IST" name="setUp" finished-at="2026-02-25T15:25:00 IST" duration-ms="9404" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:24:51 IST" name="setUp" finished-at="2026-02-25T15:25:00 IST" duration-ms="9390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:24:51 IST" name="setUp" finished-at="2026-02-25T15:25:00 IST" duration-ms="9413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:24:51 IST" name="setUp" finished-at="2026-02-25T15:25:00 IST" duration-ms="9327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="recipesPageTest()[pri:3, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:00 IST" name="recipesPageTest" finished-at="2026-02-25T15:25:09 IST" duration-ms="8163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- recipesPageTest -->
+        <test-method signature="searchTest()[pri:2, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:00 IST" name="searchTest" finished-at="2026-02-25T15:25:08 IST" duration-ms="7043" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchTest -->
+        <test-method signature="homepageTest()[pri:1, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:00 IST" name="homepageTest" finished-at="2026-02-25T15:25:08 IST" duration-ms="7704" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homepageTest -->
+        <test-method signature="categoriesTest()[pri:4, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:00 IST" name="categoriesTest" finished-at="2026-02-25T15:25:05 IST" duration-ms="4507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- categoriesTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:05 IST" name="tearDown" finished-at="2026-02-25T15:25:10 IST" duration-ms="4812" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:08 IST" name="tearDown" finished-at="2026-02-25T15:25:10 IST" duration-ms="2363" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:08 IST" name="tearDown" finished-at="2026-02-25T15:25:10 IST" duration-ms="1551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:09 IST" name="tearDown" finished-at="2026-02-25T15:25:10 IST" duration-ms="1414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:10 IST" name="setUp" finished-at="2026-02-25T15:25:16 IST" duration-ms="6645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:10 IST" name="setUp" finished-at="2026-02-25T15:25:17 IST" duration-ms="7440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:10 IST" name="setUp" finished-at="2026-02-25T15:25:14 IST" duration-ms="4201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:10 IST" name="setUp" finished-at="2026-02-25T15:25:15 IST" duration-ms="4993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="browserNavTest()[pri:7, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:14 IST" name="browserNavTest" finished-at="2026-02-25T15:25:19 IST" duration-ms="4831" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserNavTest -->
+        <test-method signature="pageLoadTest()[pri:8, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:15 IST" name="pageLoadTest" finished-at="2026-02-25T15:25:19 IST" duration-ms="3500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageLoadTest -->
+        <test-method signature="navigationTest()[pri:5, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:16 IST" name="navigationTest" finished-at="2026-02-25T15:25:20 IST" duration-ms="3387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigationTest -->
+        <test-method signature="footerTest()[pri:6, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:17 IST" name="footerTest" finished-at="2026-02-25T15:25:20 IST" duration-ms="2130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- footerTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:19 IST" name="tearDown" finished-at="2026-02-25T15:25:21 IST" duration-ms="2182" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:19 IST" name="tearDown" finished-at="2026-02-25T15:25:21 IST" duration-ms="1843" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:20 IST" name="tearDown" finished-at="2026-02-25T15:25:21 IST" duration-ms="1289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:20 IST" name="tearDown" finished-at="2026-02-25T15:25:21 IST" duration-ms="1260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:21 IST" name="setUp" finished-at="2026-02-25T15:25:25 IST" duration-ms="3818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:21 IST" name="setUp" finished-at="2026-02-25T15:25:28 IST" duration-ms="7330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:21 IST" name="setUp" finished-at="2026-02-25T15:25:25 IST" duration-ms="4088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:21 IST" name="setUp" finished-at="2026-02-25T15:25:28 IST" duration-ms="6503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="sitemapTest()[pri:9, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:25 IST" name="sitemapTest" finished-at="2026-02-25T15:25:26 IST" duration-ms="1835" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sitemapTest -->
+        <test-method signature="loginTest()[pri:11, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:25 IST" name="loginTest" finished-at="2026-02-25T15:25:29 IST" duration-ms="4539" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:26 IST" name="tearDown" finished-at="2026-02-25T15:25:31 IST" duration-ms="4333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="registerTest()[pri:12, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:28 IST" name="registerTest" finished-at="2026-02-25T15:25:29 IST" duration-ms="1771" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerTest -->
+        <test-method signature="accessibilityTest()[pri:10, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:28 IST" name="accessibilityTest" finished-at="2026-02-25T15:25:30 IST" duration-ms="1554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- accessibilityTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:29 IST" name="tearDown" finished-at="2026-02-25T15:25:31 IST" duration-ms="1435" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:30 IST" name="tearDown" finished-at="2026-02-25T15:25:31 IST" duration-ms="1205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:30 IST" name="tearDown" finished-at="2026-02-25T15:25:31 IST" duration-ms="1153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:31 IST" name="setUp" finished-at="2026-02-25T15:25:38 IST" duration-ms="6977" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:31 IST" name="setUp" finished-at="2026-02-25T15:25:37 IST" duration-ms="6705" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:31 IST" name="setUp" finished-at="2026-02-25T15:25:37 IST" duration-ms="6318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:31 IST" name="setUp" finished-at="2026-02-25T15:25:37 IST" duration-ms="6452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="profileTest()[pri:15, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:37 IST" name="profileTest" finished-at="2026-02-25T15:25:39 IST" duration-ms="1414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- profileTest -->
+        <test-method signature="authenticationPresenceTest()[pri:16, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:37 IST" name="authenticationPresenceTest" finished-at="2026-02-25T15:25:38 IST" duration-ms="662" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- authenticationPresenceTest -->
+        <test-method signature="savedRecipeTest()[pri:14, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:37 IST" name="savedRecipeTest" finished-at="2026-02-25T15:25:40 IST" duration-ms="2331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- savedRecipeTest -->
+        <test-method signature="accountTest()[pri:13, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:38 IST" name="accountTest" finished-at="2026-02-25T15:25:40 IST" duration-ms="2633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- accountTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:38 IST" name="tearDown" finished-at="2026-02-25T15:25:41 IST" duration-ms="2686" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:39 IST" name="tearDown" finished-at="2026-02-25T15:25:41 IST" duration-ms="2219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:40 IST" name="tearDown" finished-at="2026-02-25T15:25:41 IST" duration-ms="1301" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@74fe5c40]" started-at="2026-02-25T15:25:40 IST" name="tearDown" finished-at="2026-02-25T15:25:41 IST" duration-ms="794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- allrecipe.EndToEndTest -->
+    </test> <!-- Core and User Tests -->
+    <test started-at="2026-02-25T15:25:41 IST" name="Recipe Tests" finished-at="2026-02-25T15:25:59 IST" duration-ms="17794">
+      <class name="allrecipe.EndToEndTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:41 IST" name="setUp" finished-at="2026-02-25T15:25:48 IST" duration-ms="6854" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:41 IST" name="setUp" finished-at="2026-02-25T15:25:48 IST" duration-ms="6708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:41 IST" name="setUp" finished-at="2026-02-25T15:25:45 IST" duration-ms="4164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:41 IST" name="setUp" finished-at="2026-02-25T15:25:48 IST" duration-ms="6947" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="recipeFilterTest()[pri:18, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:45 IST" name="recipeFilterTest" finished-at="2026-02-25T15:25:49 IST" duration-ms="3518" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- recipeFilterTest -->
+        <test-method signature="recipeSortingTest()[pri:19, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:48 IST" name="recipeSortingTest" finished-at="2026-02-25T15:25:51 IST" duration-ms="3397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- recipeSortingTest -->
+        <test-method signature="recipeDetailsTest()[pri:17, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:48 IST" name="recipeDetailsTest" finished-at="2026-02-25T15:25:52 IST" duration-ms="3796" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- recipeDetailsTest -->
+        <test-method signature="recipeReviewTest()[pri:20, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:48 IST" name="recipeReviewTest" finished-at="2026-02-25T15:25:51 IST" duration-ms="2949" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- recipeReviewTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:49 IST" name="tearDown" finished-at="2026-02-25T15:25:52 IST" duration-ms="3269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:51 IST" name="tearDown" finished-at="2026-02-25T15:25:52 IST" duration-ms="1221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:51 IST" name="tearDown" finished-at="2026-02-25T15:25:52 IST" duration-ms="1088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:52 IST" name="tearDown" finished-at="2026-02-25T15:25:53 IST" duration-ms="858" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:52 IST" name="setUp" finished-at="2026-02-25T15:25:57 IST" duration-ms="4339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:52 IST" name="setUp" finished-at="2026-02-25T15:25:55 IST" duration-ms="2549" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="recipePrintTest()[pri:22, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:55 IST" name="recipePrintTest" finished-at="2026-02-25T15:25:58 IST" duration-ms="3282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- recipePrintTest -->
+        <test-method signature="recipeSharingTest()[pri:21, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:57 IST" name="recipeSharingTest" finished-at="2026-02-25T15:25:58 IST" duration-ms="1857" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- recipeSharingTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:58 IST" name="tearDown" finished-at="2026-02-25T15:25:59 IST" duration-ms="698" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@38425407]" started-at="2026-02-25T15:25:58 IST" name="tearDown" finished-at="2026-02-25T15:25:59 IST" duration-ms="632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- allrecipe.EndToEndTest -->
+    </test> <!-- Recipe Tests -->
+    <test started-at="2026-02-25T15:25:59 IST" name="Content and Technical Tests" finished-at="2026-02-25T15:28:29 IST" duration-ms="149661">
+      <class name="allrecipe.BrokenLinkDetection">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.BrokenLinkDetection@662ac478]" started-at="2026-02-25T15:27:24 IST" name="setUp" finished-at="2026-02-25T15:27:36 IST" duration-ms="11719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyBrokenLinks()[pri:34, instance:allrecipe.BrokenLinkDetection@662ac478]" started-at="2026-02-25T15:27:36 IST" name="verifyBrokenLinks" finished-at="2026-02-25T15:28:28 IST" duration-ms="52002" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBrokenLinks -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.BrokenLinkDetection@662ac478]" started-at="2026-02-25T15:28:28 IST" name="tearDown" finished-at="2026-02-25T15:28:29 IST" duration-ms="994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- allrecipe.BrokenLinkDetection -->
+      <class name="allrecipe.EndToEndTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:25:59 IST" name="setUp" finished-at="2026-02-25T15:26:11 IST" duration-ms="11855" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:25:59 IST" name="setUp" finished-at="2026-02-25T15:26:15 IST" duration-ms="15955" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:25:59 IST" name="setUp" finished-at="2026-02-25T15:26:13 IST" duration-ms="14040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="videosTest()[pri:23, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:26:11 IST" name="videosTest" finished-at="2026-02-25T15:26:18 IST" duration-ms="7045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- videosTest -->
+        <test-method signature="seasonalTest()[pri:25, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:26:13 IST" name="seasonalTest" finished-at="2026-02-25T15:26:26 IST" duration-ms="12997" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- seasonalTest -->
+        <test-method signature="articlesTest()[pri:24, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:26:15 IST" name="articlesTest" finished-at="2026-02-25T15:26:25 IST" duration-ms="9693" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- articlesTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:26:18 IST" name="tearDown" finished-at="2026-02-25T15:26:49 IST" duration-ms="31344" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:26:25 IST" name="tearDown" finished-at="2026-02-25T15:26:56 IST" duration-ms="31509" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:26:26 IST" name="tearDown" finished-at="2026-02-25T15:26:48 IST" duration-ms="21741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:26:48 IST" name="setUp" finished-at="2026-02-25T15:27:01 IST" duration-ms="12829" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:26:49 IST" name="setUp" finished-at="2026-02-25T15:26:59 IST" duration-ms="9449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:26:56 IST" name="setUp" finished-at="2026-02-25T15:27:11 IST" duration-ms="14382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="collectionsTest()[pri:27, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:26:59 IST" name="collectionsTest" finished-at="2026-02-25T15:27:08 IST" duration-ms="9616" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- collectionsTest -->
+        <test-method signature="trendingTest()[pri:26, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:01 IST" name="trendingTest" finished-at="2026-02-25T15:27:03 IST" duration-ms="1962" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- trendingTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:03 IST" name="tearDown" finished-at="2026-02-25T15:27:10 IST" duration-ms="6916" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:08 IST" name="tearDown" finished-at="2026-02-25T15:27:10 IST" duration-ms="1510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:10 IST" name="setUp" finished-at="2026-02-25T15:27:14 IST" duration-ms="4276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:10 IST" name="setUp" finished-at="2026-02-25T15:27:17 IST" duration-ms="7402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="responsiveTest()[pri:28, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:11 IST" name="responsiveTest" finished-at="2026-02-25T15:27:15 IST" duration-ms="4427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- responsiveTest -->
+        <test-method signature="performanceTest()[pri:29, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:14 IST" name="performanceTest" finished-at="2026-02-25T15:27:18 IST" duration-ms="4371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- performanceTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:15 IST" name="tearDown" finished-at="2026-02-25T15:27:22 IST" duration-ms="6710" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="errorPageTest()[pri:30, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:17 IST" name="errorPageTest" finished-at="2026-02-25T15:27:20 IST" duration-ms="2320" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- errorPageTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:18 IST" name="tearDown" finished-at="2026-02-25T15:27:24 IST" duration-ms="5548" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:20 IST" name="tearDown" finished-at="2026-02-25T15:27:22 IST" duration-ms="2085" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:22 IST" name="setUp" finished-at="2026-02-25T15:27:24 IST" duration-ms="2428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:22 IST" name="setUp" finished-at="2026-02-25T15:27:26 IST" duration-ms="4496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:22 IST" name="setUp" finished-at="2026-02-25T15:27:27 IST" duration-ms="5223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="socialMediaTest()[pri:31, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:24 IST" name="socialMediaTest" finished-at="2026-02-25T15:27:30 IST" duration-ms="5420" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- socialMediaTest -->
+        <test-method signature="externalLinksTest()[pri:32, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:26 IST" name="externalLinksTest" finished-at="2026-02-25T15:27:36 IST" duration-ms="9843" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- externalLinksTest -->
+        <test-method signature="securityTest()[pri:33, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:27 IST" name="securityTest" finished-at="2026-02-25T15:27:32 IST" duration-ms="4522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- securityTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:30 IST" name="tearDown" finished-at="2026-02-25T15:27:39 IST" duration-ms="9332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:32 IST" name="tearDown" finished-at="2026-02-25T15:27:39 IST" duration-ms="6696" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.EndToEndTest@31190526]" started-at="2026-02-25T15:27:36 IST" name="tearDown" finished-at="2026-02-25T15:27:39 IST" duration-ms="2954" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- allrecipe.EndToEndTest -->
+      <class name="allrecipe.ResponsiveUITest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.ResponsiveUITest@6743e411]" started-at="2026-02-25T15:25:59 IST" name="setUp" finished-at="2026-02-25T15:26:07 IST" duration-ms="8427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.ResponsiveUITest@6743e411]" started-at="2026-02-25T15:25:59 IST" name="setUp" finished-at="2026-02-25T15:26:09 IST" duration-ms="10006" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.ResponsiveUITest@6743e411]" started-at="2026-02-25T15:25:59 IST" name="setUp" finished-at="2026-02-25T15:26:14 IST" duration-ms="14670" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:allrecipe.ResponsiveUITest@6743e411]" started-at="2026-02-25T15:25:59 IST" name="setUp" finished-at="2026-02-25T15:26:06 IST" duration-ms="7241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyResponsiveLayouts(int,int,java.lang.String)[pri:0, instance:allrecipe.ResponsiveUITest@6743e411]" started-at="2026-02-25T15:26:06 IST" name="verifyResponsiveLayouts" data-provider="screenResolutions" finished-at="2026-02-25T15:26:34 IST" duration-ms="27391" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[375]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[667]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[iPhone]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyResponsiveLayouts -->
+        <test-method signature="verifyResponsiveLayouts(int,int,java.lang.String)[pri:0, instance:allrecipe.ResponsiveUITest@6743e411]" started-at="2026-02-25T15:26:07 IST" name="verifyResponsiveLayouts" data-provider="screenResolutions" finished-at="2026-02-25T15:26:40 IST" duration-ms="32010" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1920]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1080]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Desktop]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyResponsiveLayouts -->
+        <test-method signature="verifyResponsiveLayouts(int,int,java.lang.String)[pri:0, instance:allrecipe.ResponsiveUITest@6743e411]" started-at="2026-02-25T15:26:09 IST" name="verifyResponsiveLayouts" data-provider="screenResolutions" finished-at="2026-02-25T15:26:36 IST" duration-ms="26956" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1024]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[768]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Tablet]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyResponsiveLayouts -->
+        <test-method signature="verifyResponsiveLayouts(int,int,java.lang.String)[pri:0, instance:allrecipe.ResponsiveUITest@6743e411]" started-at="2026-02-25T15:26:14 IST" name="verifyResponsiveLayouts" data-provider="screenResolutions" finished-at="2026-02-25T15:26:56 IST" duration-ms="42594" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[360]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[800]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Android]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyResponsiveLayouts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.ResponsiveUITest@6743e411]" started-at="2026-02-25T15:26:34 IST" name="tearDown" finished-at="2026-02-25T15:27:05 IST" duration-ms="31504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.ResponsiveUITest@6743e411]" started-at="2026-02-25T15:26:36 IST" name="tearDown" finished-at="2026-02-25T15:27:07 IST" duration-ms="31313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.ResponsiveUITest@6743e411]" started-at="2026-02-25T15:26:40 IST" name="tearDown" finished-at="2026-02-25T15:27:11 IST" duration-ms="31573" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:allrecipe.ResponsiveUITest@6743e411]" started-at="2026-02-25T15:26:56 IST" name="tearDown" finished-at="2026-02-25T15:27:22 IST" duration-ms="25872" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- allrecipe.ResponsiveUITest -->
+    </test> <!-- Content and Technical Tests -->
+  </suite> <!-- AllRecipes Automation Suite -->
+</testng-results>

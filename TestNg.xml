@@ -1,0 +1,58 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AllRecipes Automation Suite"
+       parallel="methods"
+       thread-count="4"
+       verbose="1">
+
+    <!-- ===== Listener for auto screenshot ===== -->
+    <listeners>
+        <listener class-name="allrecipe.Listener"/>
+    </listeners>
+
+    <!-- ===== CORE + USER TESTS ===== -->
+    <test name="Core and User Tests">
+        <groups>
+            <run>
+                <include name="core"/>
+                <include name="user"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="allrecipe.EndToEndTest"/>
+            <class name="allrecipe.BrokenLinkDetection"/>
+        </classes>
+    </test>
+
+    <!-- ===== RECIPE TESTS ===== -->
+    <test name="Recipe Tests">
+        <groups>
+            <run>
+                <include name="recipe"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="allrecipe.EndToEndTest"/>
+            <class name="allrecipe.BrokenLinkDetection"/>
+        </classes>
+    </test>
+
+    <!-- ===== CONTENT + TECH TESTS ===== -->
+    <test name="Content and Technical Tests">
+        <groups>
+            <run>
+                <include name="content"/>
+                <include name="technical"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="allrecipe.EndToEndTest"/>
+            <class name="allrecipe.BrokenLinkDetection"/>
+            <class name="allrecipe.ResponsiveUITest"/>
+        </classes>
+    </test>
+
+</suite>
